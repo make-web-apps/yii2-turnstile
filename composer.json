@@ -1,0 +1,57 @@
+{
+    "name": "make-web/yii2-turnstile",
+    "description": "Cloudflare Turnstile CAPTCHA for Yii 2: form widget, model validator and server-side verifier (PSR-18)",
+    "type": "yii2-extension",
+    "keywords": ["yii2", "yii2-extension", "turnstile", "cloudflare", "captcha", "recaptcha", "widget", "validator"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "make-web",
+            "homepage": "https://make-web.pl"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/make-web/yii2-turnstile/issues",
+        "source": "https://github.com/make-web/yii2-turnstile"
+    },
+    "require": {
+        "php": ">=8.1",
+        "yiisoft/yii2": "~2.0.45",
+        "psr/http-client": "^1.0",
+        "psr/http-factory": "^1.0"
+    },
+    "require-dev": {
+        "guzzlehttp/guzzle": "^7.4",
+        "phpunit/phpunit": "^10.5",
+        "phpstan/phpstan": "^2.1"
+    },
+    "suggest": {
+        "guzzlehttp/guzzle": "Used as the HTTP client when no PSR-18 client is configured"
+    },
+    "autoload": {
+        "psr-4": {
+            "makeweb\\turnstile\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "makeweb\\turnstile\\tests\\": "tests/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ],
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress"
+    }
+}
