@@ -5,7 +5,7 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
-## [1.0.0] - 2026-10-02
+## [1.0.0] - 2026-12-07
 
 ### Added
 
@@ -16,5 +16,5 @@ All notable changes to this project are documented in this file. The format foll
 - `Verifier` for the siteverify endpoint over any PSR-18 client (Guzzle by default); fails closed.
 - `testing\FakeVerifier` and `testing\TestKeys` for the tests of applications.
 
-[Unreleased]: https://github.com/make-web/yii2-turnstile/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/make-web/yii2-turnstile/releases/tag/v1.0.0
+[Unreleased]: https://github.com/make-web-apps/yii2-turnstile/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/make-web-apps/yii2-turnstile/releases/tag/v1.0.0

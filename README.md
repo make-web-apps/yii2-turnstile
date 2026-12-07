@@ -1,6 +1,6 @@
 # Cloudflare Turnstile for Yii 2
 
-[![CI](https://github.com/make-web/yii2-turnstile/actions/workflows/ci.yml/badge.svg)](https://github.com/make-web/yii2-turnstile/actions/workflows/ci.yml)
+[![CI](https://github.com/make-web-apps/yii2-turnstile/actions/workflows/ci.yml/badge.svg)](https://github.com/make-web-apps/yii2-turnstile/actions/workflows/ci.yml)
 [![Latest Version](https://img.shields.io/packagist/v/make-web/yii2-turnstile.svg)](https://packagist.org/packages/make-web/yii2-turnstile)
 [![License](https://img.shields.io/packagist/l/make-web/yii2-turnstile.svg)](LICENSE)
 
